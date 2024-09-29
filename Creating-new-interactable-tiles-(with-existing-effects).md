@@ -1,4 +1,6 @@
-## This is for creating tiles with effects that already exist
+> Note: This is for creating tiles with effects that already exist, not implementing completely new tile effects.
+
+## Creating new interactable tiles
 
 Right click within the Assets folder > `Create` > `ScriptableObjects` > `Tiles`
 
