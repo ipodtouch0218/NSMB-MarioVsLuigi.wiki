@@ -1,10 +1,9 @@
+## Modding Guide (v1.8 and newer)
+* Pending...
+
 ## Modding Guide (v1.7 and older)
 ### Map Creation
 * [Creating interactable tiles](https://github.com/ipodtouch0218/NSMB-MarioVsLuigi/wiki/Creating-new-interactable-tiles-using-existing-effects-(v1.7))
 ### Characters
 * [Adding custom characters](https://github.com/ipodtouch0218/NSMB-MarioVsLuigi/wiki/Adding-custom-characters-(v1.7))
 * [Creating additional color palettes](https://github.com/ipodtouch0218/NSMB-MarioVsLuigi/wiki/Creating-additional-color-palettes-(v1.7))
-
-## Modding Guide (v1.8 and newer)
-* More to come.
-
