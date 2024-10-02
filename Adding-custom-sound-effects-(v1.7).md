@@ -1,4 +1,4 @@
-> Written by [@IvythePoS](https://github.com/ivythepos)
+> *Written by [@IvythePoS](https://github.com/ivythepos)*
 
 ## Prepare your custom sound effects
 1. Get an audio file of the sound you want to add, either WAV or OGG are recommended.
