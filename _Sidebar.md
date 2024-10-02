@@ -1,5 +1,5 @@
 ## Modding Guide (v1.8 and newer)
-* Pending...
+* Not yet created.
 
 ---
 
