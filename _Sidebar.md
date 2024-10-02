@@ -11,3 +11,4 @@
 * [Creating additional color palettes](https://github.com/ipodtouch0218/NSMB-MarioVsLuigi/wiki/Creating-additional-color-palettes-(v1.7))
 ### Misc
 * [Adding custom sound effects](https://github.com/ipodtouch0218/NSMB-MarioVsLuigi/wiki/Adding-custom-sound-effects-(v1.7))
+* [Adding rainbow usernames to players](https://github.com/ipodtouch0218/NSMB-MarioVsLuigi/wiki/Adding-rainbow-usernames-to-players-(v1.7))
