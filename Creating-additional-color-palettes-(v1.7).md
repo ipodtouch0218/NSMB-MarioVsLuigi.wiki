@@ -1,4 +1,4 @@
-> Written by [@miyavmeow](https://github.com/miyavmeow)
+> *Written by [@miyavmeow](https://github.com/miyavmeow)*
 
 ## Creating additional color palettes
 
