@@ -8,4 +8,4 @@
 * [Adding custom characters](https://github.com/ipodtouch0218/NSMB-MarioVsLuigi/wiki/Adding-custom-characters-(v1.7))
 * [Creating additional color palettes](https://github.com/ipodtouch0218/NSMB-MarioVsLuigi/wiki/Creating-additional-color-palettes-(v1.7))
 
-_ _
+---
