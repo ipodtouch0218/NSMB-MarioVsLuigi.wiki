@@ -4,7 +4,7 @@
 1. Get an audio file of the sound you want to add, either WAV or OGG are recommended.
 2. in your project, go to `Assets/Resources/Sound/`, and place your sound effect either directly in that folder or inside a subfolder that suits the sound effect best.
 3. Look for `Enums.cs`, and inside the script, look for `public enum Sounds : byte`.
-4. Copy and paste (or select text, then press CTRL + D to duplicate) any sound data line 
+4. Copy and paste (or select text, then press CTRL + D to duplicate) any sound data entry, such as:
    ```csharp
    [SoundData("world/block_powerup")]                      World_Block_Powerup = 69,
    ```
