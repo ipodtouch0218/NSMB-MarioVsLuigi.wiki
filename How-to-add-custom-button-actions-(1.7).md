@@ -39,11 +39,6 @@
     <td>Left Shoulder / Left Trigger</td>
   </tr>
   <tr>
-    <td>Reserve Item</td>
-    <td>Q / V</td>
-    <td>Left Shoulder / Left Trigger</td>
-  </tr>
-  <tr>
   <td colspan="3">UI</td>
   </tr>
   <tr>
