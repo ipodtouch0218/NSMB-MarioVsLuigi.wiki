@@ -13,4 +13,4 @@
 * [Adding custom sound effects](https://github.com/ipodtouch0218/NSMB-MarioVsLuigi/wiki/Adding-custom-sound-effects-(v1.7))
 * [Adding rainbow usernames to players](https://github.com/ipodtouch0218/NSMB-MarioVsLuigi/wiki/Adding-rainbow-usernames-to-players-(v1.7))
 * [Configuring Discord Rich Presence](https://github.com/ipodtouch0218/NSMB-MarioVsLuigi/wiki/Configuring-Discord-Rich-Presence-(v1.7))
-* [Adding Custom Button Actions](https://github.com/ipodtouch0218/NSMB-MarioVsLuigi/wiki/How-to-add-custom-button-actions-(1.7))
+* [Adding custom button actions](https://github.com/ipodtouch0218/NSMB-MarioVsLuigi/wiki/How-to-add-custom-button-actions-(1.7))
