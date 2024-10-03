@@ -83,7 +83,7 @@
 6. In the first two bindings, check "Keyboard" below "Use in control scheme" at the right. For the last two, check "Gamepad."
 <img width="1000" alt="image" src="https://github.com/user-attachments/assets/fafd46cb-e88e-4b92-985d-1a23a56ff13d">
 
-7. Set the first two to the appropriate keyboard keys. Recommended keys are "R [Keyboard]" and "F [Keyboard]," but this can be entirely up to you.
+7. Set the first two to the appropriate keyboard keys via the drowpdown "Path". Recommended keys are "R [Keyboard]" and "F [Keyboard]," but this can be entirely up to you.
 8. Set the last two to the appropriate gamepad buttons. we are going to use "Left Trigger [Gamepad]," but this can be entirely up to you.
 Note: If the second button binding is empty, please don't delete the secondary binding. Just leave it empty.
 <img width="128" alt="image" src="https://github.com/user-attachments/assets/bc805c83-aef7-4534-acc9-950f39ef5355">
