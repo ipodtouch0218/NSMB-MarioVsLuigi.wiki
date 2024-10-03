@@ -2,8 +2,7 @@
 
 **Note: If you don't know anything about coding, this tutorial might not be for you.**
 
-# List of default button bindings that may interfere with the gameplay:
-
+## List of default button bindings that may interfere with the gameplay:
 
 <table>
   <tr>
@@ -64,7 +63,7 @@
   </tr>
 </table>
 
-# Adding custom button actions
+## Adding custom button actions
 
 1. Open Assets/Controls.inputactions
 <img width="121" alt="image" src="https://github.com/user-attachments/assets/66d578db-50d1-483d-9cd9-8f7d3c60bcf4">
@@ -97,7 +96,7 @@ Note: If the second button binding is empty, please don't delete the secondary b
 <img width="276" alt="image" src="https://github.com/user-attachments/assets/8935e6ad-d9d1-489d-960c-0abe38854c7e">
 
 
-# Programming the actions
+## Programming the actions
 
 The button bindings are mostly automatically programmed in the game's settings and in Controls.cs. We do not need to modify anything else to make the game recognize these bindings. We still need to figure out what they'll do. We'll assume we're going to have Mario/Luigi learn a new move.
 
