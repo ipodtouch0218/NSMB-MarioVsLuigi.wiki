@@ -1,3 +1,5 @@
+> *Written by [@IvythePoS](https://github.com/ivythepos)*
+
 **Note: If you don't know anything about coding, this tutorial might not be for you.**
 
 # List of default button bindings that may interfere with the gameplay:
