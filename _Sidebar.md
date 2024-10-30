@@ -4,6 +4,7 @@
 ---
 
 ## Modding Guide (v1.7 and older)
+[Getting Started](https://github.com/ipodtouch0218/NSMB-MarioVsLuigi/wiki/Getting-Started-(v1.7))
 ### Map Creation
 * [Creating a new stage](https://github.com/ipodtouch0218/NSMB-MarioVsLuigi/wiki/Creating-a-new-stage-(v1.7))
 * [Creating interactable tiles](https://github.com/ipodtouch0218/NSMB-MarioVsLuigi/wiki/Creating-new-interactable-tiles-using-existing-effects-(v1.7))
