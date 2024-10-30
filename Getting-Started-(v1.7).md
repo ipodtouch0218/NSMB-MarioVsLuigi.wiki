@@ -1,3 +1,5 @@
+> *Heavily adapted from [@Joris](https://github.com/atwerj)*
+
 ***Note:** This is a guide on actually opening the game in the Unity editor, no actual modding will be done just yet. This guide will also assume that you're using Windows. If you're using Linux, chances are you already know how to do all this.*
 
 ## You will need:
