@@ -1,5 +1,5 @@
 ## Modding Guide (v2.0 and newer)
-* Not yet created.
+[Getting Started](https://github.com/ipodtouch0218/NSMB-MarioVsLuigi/wiki/Getting-Started-(v2.0))
 
 ---
 
