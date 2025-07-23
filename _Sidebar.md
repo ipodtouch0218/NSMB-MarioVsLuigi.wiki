@@ -1,4 +1,4 @@
-## Modding Guide (v1.8 and newer)
+## Modding Guide (v2.0 and newer)
 * Not yet created.
 
 ---
