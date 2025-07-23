@@ -14,7 +14,7 @@ The LevelTemplate is a template scene containing an MvL stage with a basic layou
 The available set of tiles can be found in Window > 2D > Tile Palette. There are two small dropdowns where you can then select a tile palette and the tilemap to modify. The "Grid" GameObject typically has two available tilemaps: `Tilemap-Ground` and `Tilemap-Semisolid`. Select your tileset, use the brush and tile away!
 
 ### Stage size
-To edit a stage's length, select the "GameManager in the Hierarchy tab (left side), then look for "Level Width Tile" in the Inspector tab (right side) and adjust it to whatever you want. Stages should always be an even number of tiles wide, making the stage an odd width causes camera issues.
+To edit a stage's length, select the "GameManager" in the Hierarchy tab (left side), then look for "Level Width Tile" in the Inspector tab (right side) and adjust it to whatever you want. Stages should always be an even number of tiles wide, making the stage an odd width causes camera issues.
 
 Make sure that the "Level Height Tile" is high enough for gameplay elements such as bricks to work properly. Typically, you want the level height to cover all interactable / breakable tiles, to ensure that the stage will properly be reset. The level boundaries are represented by a gray box that appears in the Scene view.
 
