@@ -1,5 +1,7 @@
 # PlayerData struct
 
+Represents a player that is connected to the room. Does *NOT* represent a MarioPlayer, which is the entity a player controls.
+
 | Member | Description | Access |
 |----------|----------|----------|
 | `playerRef` | A unique number identifying this player. Not guaranteed to be contiguous between all players in the room. | Read only |
