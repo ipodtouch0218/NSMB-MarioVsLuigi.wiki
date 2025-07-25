@@ -8,6 +8,6 @@ Represents the current state of the game.
 |--------|-------------|--------|
 | `number` | The frame's number, incrementing every tick. Equivalent to the number of frames since the creation of this room. Counts up within the pre-game lobby, and does not reset when a new game starts. | Read only |
 | `isVerified` | If this frame is verified by the server. Use this check around important events that are important to not predict, such as collecting items or objectives. | Read only |
-| `isPredicted` | Inverse of `isVerified`. | Read only |
+| `isPredicted` | Inverse of `Frame.isVerified`. | Read only |
 | `deltaTime` | The time in seconds between consecutive frames. By default, MvLO runs at 60tps, so `deltaTime` is equivalent to `1 / 60`. Changing this value will slow down / speed up the game. | Read / Write |
 | `playerCount` | The number of valid, connected players in the room. Equivalent to the number of `PlayerData` entities. | Read only |
