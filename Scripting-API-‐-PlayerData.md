@@ -5,7 +5,7 @@ Represents a player that is connected to the room. Does *NOT* represent a MarioP
 ## Members
 
 | Member | Description | Access |
-|----------|----------|----------|
+|--------|-------------|--------|
 | `playerRef` | A unique number identifying this player. Not guaranteed to be contiguous between all players in the room. | Read only |
 | `team` | The team the player is currently assigned to. Changing it will change the team of their Mario, if they are controlling one. | Read / Write |
 | `isRoomHost` | Whether or not the player is the room host. Writing `false` will do nothing, as at least one player must always be host. | Read / Write |
