@@ -2,6 +2,12 @@
 
 Represents the current state of the game. Use the `frame` global variable to impact the state of the game.
 
+## Functions
+
+| Function | Description |
+|----------|-------------|
+| `getStageTile(x, y)` | Returns the [`StageTile`](https://github.com/ipodtouch0218/NSMB-MarioVsLuigi/wiki/Scripting-API-%E2%80%90-StageTile) at the given coordinates. If at least one of the coordinates given is outside the bounds of the stage, this function returns `null`. |
+
 ## Members
 
 | Member | Description | Access |
