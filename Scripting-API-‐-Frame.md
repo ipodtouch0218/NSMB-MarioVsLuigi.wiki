@@ -10,3 +10,4 @@ Represents the current state of the game.
 | `isVerified` | If this frame is verified by the server. Use this check around important events that are important to not predict, such as collecting items or objectives. | Read only |
 | `isPredicted` | Inverse of `isVerified`. | Read only |
 | `deltaTime` | The time in seconds between consecutive frames. By default, MvLO runs at 60tps, so `deltaTime` is equivalent to `1 / 60`. Changing this value will slow down / speed up the game. | Read / Write |
+| `playerCount` | The number of valid, connected players in the room. Equivalent to the number of `PlayerData` entities. | Read only |
