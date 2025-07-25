@@ -1,6 +1,8 @@
-# PlayerData struct
+## PlayerData struct
 
 Represents a player that is connected to the room. Does *NOT* represent a MarioPlayer, which is the entity a player controls.
+
+## Members
 
 | Member | Description | Access |
 |----------|----------|----------|
