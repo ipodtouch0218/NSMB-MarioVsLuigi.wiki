@@ -11,3 +11,4 @@ Represents the current state of the game. Use the `frame` global variable to imp
 | `isPredicted` | Inverse of `Frame.isVerified`. | Read only |
 | `deltaTime` | The time in seconds between consecutive frames. By default, MvLO runs at 60tps, so `deltaTime` is equivalent to `1 / 60`. Changing this value will slow down / speed up the game. | Read / Write |
 | `playerCount` | The number of valid, connected players in the room. Equivalent to the number of `PlayerData` entities. | Read only |
+| `rng` | Generates a random value between 0 (inclusive) and 1 (exclusive). | Read only |
