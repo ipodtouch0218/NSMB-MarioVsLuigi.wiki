@@ -1,6 +1,6 @@
 ## Frame struct
 
-Represents the current state of the game. Use the `frame` global variable to impact the state of the game.
+Represents the current state of the game. Use the `frame` global variable to read or modify the state of the game.
 
 ## Functions
 
