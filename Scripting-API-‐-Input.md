@@ -1,6 +1,6 @@
-## Inputs struct
+## Input struct
 
-Represents a given player's gamepad as separate `Button` inputs.
+Represents a given player's gamepad as separate [`Button`](https://github.com/ipodtouch0218/NSMB-MarioVsLuigi/wiki/Scripting-API-%E2%80%90-Button) inputs.
 
 ## Members
 
