@@ -13,6 +13,7 @@ Represents the current state of the game. Use the `frame` global variable to rea
 | `create(entityPrototype)` | Creates a new entity from an `entityPrototype` (prefab). Returns the `entityRef` for the newly created entity, or `null` if the `entityPrototype` was invalid. |
 | `exists(entityRef)` | Returns `true` if the given entity exists within the world. |
 | `destroy(entityRef)` | Destroys the given entity. |
+| `get(entityRef, componentType)` | Returns a `ComponentRef` for the given entity, with the given component type. |
 
 ## Members
 
