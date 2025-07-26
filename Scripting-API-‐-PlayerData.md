@@ -14,4 +14,4 @@ Represents a player that is connected to the room. Does *NOT* represent a MarioP
 | `isSpectator` | Whether or not the player is spectating. Does not include spectation after losing all lives. | Read only |
 | `character` | The player's chosen character index. | Read only |
 | `palette` | The player's chosen palette index. | Read only |
-| `inputs` | Returns the player's current inputs. Not available during the pre-game lobby. | Read only |
+| `inputs` | Returns the player's current [`Input`](https://github.com/ipodtouch0218/NSMB-MarioVsLuigi/wiki/Scripting-API-%E2%80%90-Input)s. Not available during the pre-game lobby. | Read only |
