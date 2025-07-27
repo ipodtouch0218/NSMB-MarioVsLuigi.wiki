@@ -13,7 +13,9 @@ Represents the current state of the game. Use the `frame` global variable to rea
 | `create(entityPrototype)` | Creates a new entity from an `entityPrototype` (prefab). Returns the `entityRef` for the newly created entity, or `null` if the `entityPrototype` was invalid. |
 | `exists(entityRef)` | Returns `true` if the given entity exists within the world. |
 | `destroy(entityRef)` | Destroys the given entity. |
-| `get(entityRef, componentType)` | Returns a `ComponentRef` for the given entity, with the given component type. |
+| `add(entityRef, componentType)` | Adds a given component to the given entity. Returns `true` if successful, `false` if not. If the given entity already has a component of this type, this function will do nothing and return `true`. Returns `null` if the entity does not have a component of the given type, or if the `entityRef`/`componentType` do not exist. |
+| `get(entityRef, componentType)` | Returns a `ComponentRef` for the given entity, with the given component type. Returns `null` if the entity does not have a component of the given type, or if the `entityRef`/`componentType` do not exist. |
+| `has(entityRef, componentType)` | Returns `true` if the given entity has the given component type. Returns `false` if the entity does not have a component of the given type, or if the `entityRef`/`componentType` do not exist. |
 
 ## Members
 
