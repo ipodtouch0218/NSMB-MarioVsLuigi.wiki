@@ -14,4 +14,4 @@
 | `isSliding` | `bool` | ... | Read / Write |
 | `facingRight` | `bool` | ... | Read / Write |
 | `autoBreakFrames` | `byte` | ... | Read / Write |
-| `inLiquidType` | `LiquidType` | ... | Read / Write |
+| `inLiquidType` | [`LiquidType`](https://github.com/ipodtouch0218/NSMB-MarioVsLuigi/wiki/Scripting-API-%E2%80%90-LiquidType) | ... | Read / Write |
