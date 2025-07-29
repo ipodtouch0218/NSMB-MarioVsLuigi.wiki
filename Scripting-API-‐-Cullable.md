@@ -6,5 +6,5 @@ Allows an entity to be automatically [prediction culled](https://doc.photonengin
 
 | Field | Type | Description | Access |
 |-------|------|-------------|--------|
-| `offset` | `FPVector2` | ... | Read / Write |
+| `offset` | [`FPVector2`](https://github.com/ipodtouch0218/NSMB-MarioVsLuigi/wiki/Scripting-API-%E2%80%90-FPVector2) | ... | Read / Write |
 | `broadRadius` | `FP` | ... | Read / Write |
