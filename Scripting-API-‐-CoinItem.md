@@ -1,6 +1,6 @@
 ## CoinItem struct
 
-An item that can be spawned by collecting enough yellow [`Coin`](https://github.com/ipodtouch0218/NSMB-MarioVsLuigi/wiki/Scripting-API-%E2%80%90-Coin)s.
+An item that can be spawned by collecting enough yellow [`Coin`](https://github.com/ipodtouch0218/NSMB-MarioVsLuigi/wiki/Scripting-API-%E2%80%90-Coin)s, or from a tile.
 
 ## Fields 
 
