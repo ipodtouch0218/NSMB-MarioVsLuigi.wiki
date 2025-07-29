@@ -1,4 +1,4 @@
-## StageTile struct
+## StageTileInstance struct
 
 Represents a tile in the stage.
 
