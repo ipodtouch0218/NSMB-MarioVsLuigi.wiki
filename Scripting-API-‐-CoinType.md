@@ -1,6 +1,6 @@
 ## CoinType enum
 
-Represents the possible `Coin` types. Is a flag, so each state can be individually set.
+Represents the possible [`Coin`](https://github.com/ipodtouch0218/NSMB-MarioVsLuigi/wiki/Scripting-API-%E2%80%90-Coin) types. Is a flag, so each state can be individually set.
 
 ## Values
 
