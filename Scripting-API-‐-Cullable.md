@@ -1,6 +1,6 @@
 ## Cullable component
 
-Allows an entity to be automatically [prediction culled](https://doc.photonengine.com/quantum/current/manual/prediction-culling) when too far from the camera.
+Allows an entity to be automatically [prediction culled](https://doc.photonengine.com/quantum/current/manual/prediction-culling) when too far from an active camera.
 
 ## Fields
 
