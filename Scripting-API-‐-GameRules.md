@@ -2,6 +2,13 @@
 
 ...
 
+## Properties
+
+| Property | Type | Description | Access |
+|----------|------|-------------|--------|
+| `isLivesEnabled` | `bool` | ... | Read only |
+| `isTimerEnabled` | `bool` | ... | Read only |
+
 ## Fields
 
 | Field | Type | Description | Access |
