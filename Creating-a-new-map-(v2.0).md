@@ -1,4 +1,4 @@
-> *Written by [@Joris](https://github.com/atwerj)*
+> *Heavily adapted from [@Joris](https://github.com/atwerj)*
 
 ## Create a new map scene
 You can start creating a new map by clicking the "MvLO > Create New Map" button in the top menu bar in Unity. This will open a window prompting you to name the new map. Once done, click Create, and Unity will automatically create a new map for you based on the level template, as well as adding it to the main menu. 
