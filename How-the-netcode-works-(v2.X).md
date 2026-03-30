@@ -31,7 +31,7 @@ component ExampleComponent {
 To access this `Number` field, you need a specific entity's `EntityRef` to access:
 
 #### Systems
-[Systems](https://doc.photonengine.com/quantum/current/manual/quantum-ecs/systems) are what actually executes code. Systems are executed in the order that they are defined in `SystemSetup.User.cs`. They **must** be stateless, containing no modifiable variables (this is what components on entities are for!). The current state of the game is stored in the [`Frame`](https://doc-api.photonengine.com/en/quantum/current/class_quantum_1_1_frame.html) instance, passed into most methods.
+[Systems](https://doc.photonengine.com/quantum/current/manual/quantum-ecs/systems) are what actually executes code. Systems are executed in the order that they are defined in `SystemSetup.User.cs`, if you don't add your system to this file it won't ever run. System classes **must** be stateless, containing no modifiable variables (this is what components on entities are for!). The current state of the game is accessible via the [`Frame`](https://doc-api.photonengine.com/en/quantum/current/class_quantum_1_1_frame.html), which will be passed into your system's `Update()` method. If you need to modify the frame in helper functions, pass in the `Frame` instance!
 
 The most basic system should inherit from [`SystemMainThread`](https://doc-api.photonengine.com/en/quantum/current/class_quantum_1_1_system_main_thread.html) -- it will run the `Update()` method once per frame:
 ```csharp
