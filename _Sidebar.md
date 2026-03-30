@@ -1,6 +1,6 @@
 ## Modding Guide (v2.0 and newer)
-[Getting Started](https://github.com/ipodtouch0218/NSMB-MarioVsLuigi/wiki/Getting-Started-(v2.X))
-[How the netcode works](https://github.com/ipodtouch0218/NSMB-MarioVsLuigi/wiki/How-the-netcode-works(v2.X))
+* [Getting Started](https://github.com/ipodtouch0218/NSMB-MarioVsLuigi/wiki/Getting-Started-(v2.X))
+* [How the netcode works](https://github.com/ipodtouch0218/NSMB-MarioVsLuigi/wiki/How-the-netcode-works(v2.X))
 ### Map Creation
 * [Creating a new map](https://github.com/ipodtouch0218/NSMB-MarioVsLuigi/wiki/Creating-a-new-map-(v2.0))
 
