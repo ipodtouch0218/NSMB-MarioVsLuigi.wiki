@@ -5,7 +5,7 @@
 ## You will need:
 * Git, [available here](https://git-scm.com/downloads/win), use the installer.
 * Unity Hub, [available here](https://unity.com/download)
-* Unity Editor, 6000.0.48f1 or newer. Available through the Unity Hub's "Installs" tab (on the left).
+* Unity Editor, 6000.3.10f1 or newer. Available through the Unity Hub's "Installs" tab (on the left).
 * Optional: GitHub Desktop, [available here](https://desktop.github.com/download/).
 
 ## Cloning the project
@@ -23,7 +23,7 @@
 
 3. **Opening in Unity Hub:** Open Unity Hub, click "Add" > "Add project from disk", then select the folder you cloned the repository into. 
 
-4. **Open the MainMenu scene:** Inside the Assets folder in the bottom center of your screen, double click to open the "Scenes" folder, and then double click to open the "MainMenu" scene. This should bring up the main menu of the game. From here, try running the game by clicking the play button (looks like `►`) at the top center of your screen.
+4. **Open the MainMenu scene:** Inside the `Assets/Scenes` folder, and then double click to open the "MainMenu" scene. This should bring up the main menu of the game. From here, try running the game by clicking the play button (looks like `►`) at the top center of your screen.
 
 ***
 
