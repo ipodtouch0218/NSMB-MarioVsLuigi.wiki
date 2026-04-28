@@ -22,16 +22,26 @@ For its simulation logic, Quantum uses an Entity Component System model, rather 
 Entities are the ECS equivalent to Unity's GameObjects. They do not store anything directly, only the components attached to them can store information. They are identified via their `EntityRef` -- they cannot be passed around as class instances directly.
 
 #### Components
-[Components](https://doc.photonengine.com/quantum/current/manual/quantum-ecs/components) are strictly data containers. Unlike Unity's `MonoBehaviour` components, they **do not** execute code, and as such do not have `Start()` or `Update()` methods. [Quantum components should be defined in a file ending in `.qtn`](https://doc.photonengine.com/quantum/current/manual/quantum-ecs/dsl#components):
+[Components](https://doc.photonengine.com/quantum/current/manual/quantum-ecs/components) are strictly data containers. Unlike Unity's `MonoBehaviour` components, they **do not** execute code, and as such do not have `Start()` or `Update()` methods. [Quantum components should be defined in a file ending in `.qtn`](https://doc.photonengine.com/quantum/current/manual/quantum-ecs/dsl#components) with `Assets/QuantumUser/Simulation`:
 ```qtn
 component ExampleComponent {
     int Number;
 }
 ```
 To access this `Number` field, you need a specific entity's `EntityRef` to access:
+```csharp
+public void PrintNumber(Frame f, EntityRef entity) {
+    var exampleComponent = f.Unsafe.GetPointer<ExampleComponent>(entity);
+    Log.Debug($"{entity}'s number is {exampleComponent->Number}!");
+}
+```
 
 #### Systems
-[Systems](https://doc.photonengine.com/quantum/current/manual/quantum-ecs/systems) are what actually executes code. Systems are executed in the order that they are defined in `SystemSetup.User.cs`, if you don't add your system to this file it won't ever run. System classes **must** be stateless, containing no modifiable variables (this is what components on entities are for!). The current state of the game is accessible via the [`Frame`](https://doc-api.photonengine.com/en/quantum/current/class_quantum_1_1_frame.html), which will be passed into your system's `Update()` method. If you need to modify the frame in helper functions, pass in the `Frame` instance!
+[Systems](https://doc.photonengine.com/quantum/current/manual/quantum-ecs/systems) are what actually executes code. Systems exist irrespective of any one entity -- they are effectively global singletons. You cannot add/remove systems while the simulation is running, systems must be created at the start (but they can be enabled/disabled)
+
+> **IMPORTANT:** Systems are executed in the order that they are defined in `SystemSetup.User.cs`, if you don't add your system to this file, it won't ever run!
+
+System classes **must** be stateless, containing no modifiable variables (this is what components on entities are for!). The current state of the game is accessible via the [`Frame`](https://doc-api.photonengine.com/en/quantum/current/class_quantum_1_1_frame.html), which will be passed into your system's `Update()` method. If you need to modify the frame in helper functions, always pass in the `Frame` instance!
 
 The most basic system should inherit from [`SystemMainThread`](https://doc-api.photonengine.com/en/quantum/current/class_quantum_1_1_system_main_thread.html) -- it will run the `Update()` method once per frame:
 ```csharp
